@@ -92,6 +92,7 @@ and learning projects. Project names link to their source repositories.
 - [Milky2018/wgpu_mbt](https://github.com/moonbit-community/wgpu-mbt): MoonBit bindings for the `wgpu-native` WebGPU API.
 - [Milky2018/moon_rapier](https://github.com/moonbit-community/moon_rapier): A MoonBit port of the Rapier physics engine.
 - [moonbit-community/diago](https://github.com/moonbit-community/diago): A diagram toolkit with D2-compatible input, multiple layout engines, and SVG or text output.
+- [tomsabay/snapstl](https://github.com/Tomsabay/moonbit-snapstl): A zero-dependency watertight 2-manifold Cartesian-CSG parametric 3D STL kernel and FDM model library with an in-browser live demo.
 
 ## Developer Tools
 
