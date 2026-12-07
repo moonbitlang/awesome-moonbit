@@ -103,6 +103,7 @@ and learning projects. Project names link to their source repositories.
 - [tree-sitter-moonbit](https://github.com/moonbitlang/tree-sitter-moonbit): The official Tree-sitter grammar for MoonBit.
 - [setup-moonbit](https://github.com/hustcer/setup-moonbit): A GitHub Action for installing and caching the MoonBit toolchain.
 - [moonbit.nvim](https://github.com/moonbit-community/moonbit.nvim): MoonBit language support for Neovim.
+- [moonbit-corpus](https://github.com/wehhew/moonbit-corpus): Compiler- and Wasm-sandbox-verified MoonBit 1.0 LLM training corpus (CPT/SFT/RLVR), 736-task evaluation harness, and local Ollama models.
 
 ## Showcase and Learning Projects
 
