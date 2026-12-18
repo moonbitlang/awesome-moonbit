@@ -37,6 +37,7 @@ and learning projects. Project names link to their source repositories.
 - [moonbit-community/NyaCSV](https://github.com/moonbit-community/NyaCSV): CSV parsing with quoted fields, custom delimiters, and streaming-friendly APIs.
 - [moonbit-community/cmark](https://github.com/moonbit-community/cmark.mbt): A CommonMark parsing and rendering toolkit.
 - [mizchi/markdown](https://github.com/mizchi/markdown.mbt): A lossless, incremental Markdown parser and compiler for editor workloads.
+- [yuxuan-fan/moonmark](https://github.com/yuxuan-fan/moonmark): A CommonMark parser and HTML renderer with GFM extensions and TOML/JSON/YAML conversion (655/655 spec examples).
 - [moonbit-community/XMLParser](https://github.com/moonbit-community/XMLParser): XML parsing for elements, attributes, comments, CDATA, and processing instructions.
 - [moonbit-community/prettyprinter](https://github.com/moonbit-community/prettyprinter): A composable document-layout and pretty-printing library.
 - [gmlewis/base64](https://github.com/gmlewis/moonbit-base64): A maintained Base64 encoder and decoder based on Go's implementation.
