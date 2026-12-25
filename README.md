@@ -52,6 +52,7 @@ and learning projects. Project names link to their source repositories.
 - [tonyfettes/unicode](https://github.com/moonbit-community/tonyfettes-unicode): Unicode 16 data and algorithms including normalization, IDNA, bidirectional text, and Punycode.
 - [moonbit-community/fuzzy_match](https://github.com/moonbit-community/fuzzy_match): Fuzzy string matching and searching adapted from Jane Street's `fuzzy_match`.
 - [Careylq/spell.mbt](https://github.com/Careylq/spell.mbt): Hunspell `.aff`/`.dic` parsing, affix morphology and spell judgement in pure MoonBit, with suggestions.
+- [dootask/formula](https://github.com/dootask/formula-moonbit): Zero-dependency pure MoonBit isomorphic spreadsheet and Bitable formula engine with 45+ functions, DAG dependency resolution, and Native/JS/Wasm/Wasm-GC targets.
 
 ### Application Development
 
@@ -113,6 +114,7 @@ and learning projects. Project names link to their source repositories.
 - [mbtcc](https://github.com/moonbitlang/mbtcc): A C11 compiler implemented in MoonBit.
 - [MoonbitNES](https://github.com/moonbit-community/MoonbitNES): A Nintendo Entertainment System emulator written in MoonBit.
 - [fullstack-moonbit](https://github.com/moonbit-community/fullstack-moonbit): A full-stack todo example using Rabbita and Moonback with SSR and hydration, targeting browser, server, and desktop from one MoonBit project.
+- [dootask/tables](https://github.com/dootask/tables): Open-source multi-dimensional Bitable app with a 100% MoonBit Native backend (SQLite WAL + SSE, ~28.5 MB dual-arch Docker image) and an isomorphic MoonBit Wasm-GC formula engine.
 
 ## Documentation and Learning
 
