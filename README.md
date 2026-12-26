@@ -65,6 +65,7 @@ and learning projects. Project names link to their source repositories.
 - [mizchi/tui](https://github.com/mizchi/tui.mbt): A reactive terminal user-interface library.
 - [wzzc-dev/moui](https://github.com/wzzc-dev/MoUI): A multi-platform MoonBit declarative GUI framework — build declarative UI apps with shared platform-neutral logic.
 - [LING71671/moon-egui](https://github.com/LING71671/moon-egui): A lightweight, high-performance pure-MoonBit immediate-mode GUI library for WebAssembly, Canvas, and games.
+- [CAlM123451/labguard](https://github.com/CAlM123451/labguard): Clinical lab result and critical-value toolkit (40 rules, WS/T 404/780 reference intervals, unit conversion, LIS import), plus two general sub-packages: `mc` (seeded RNG, distributions, Monte Carlo, bootstrap, permutation tests) and `clean` (CSV parsing, missing/outlier stats, schema validation).
 
 ### Data Structures and Algorithms
 
