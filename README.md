@@ -85,6 +85,9 @@ and learning projects. Project names link to their source repositories.
 - [moonbit-community/postgres](https://github.com/moonbit-community/postgres.mbt): A PostgreSQL client library with an included connection pool.
 - [mizchi/wit](https://github.com/mizchi/wit.mbt): A parser and resolver for WebAssembly Interface Types.
 - [gmlewis/moonbit-pdk](https://github.com/gmlewis/moonbit-pdk): The actively maintained Extism plug-in development kit for MoonBit.
+- [CoolrfulDARkness/moonsctp](https://github.com/CoolrfulDARkness/moonsctp): Pure-MoonBit, Sans-I/O RFC 9260 SCTP, RFC 3758 PR-SCTP, and RFC 8831/8832 WebRTC DataChannel (DCEP) multi-stream transport stack with multi-homing and Go `pion/sctp` CI interop ([Mooncakes](https://mooncakes.io/docs/CoolrfulDARkness/moonsctp)).
+- [CoolrfulDARkness/moontlcp](https://github.com/CoolrfulDARkness/moontlcp): Pure-MoonBit, Sans-I/O Chinese commercial cryptography stack implementing GM/T 0024 TLCP 1.1 (SM2/SM3/SM4/X.509) and GB/T 38635 SM9 BN256 IBE with zero-table bit-sliced SM4 and Tongsuo 8.4.0 CI interop ([Mooncakes](https://mooncakes.io/docs/CoolrfulDARkness/moontlcp)).
+- [CoolrfulDARkness/moonvoprf](https://github.com/CoolrfulDARkness/moonvoprf): Pure-MoonBit, constant-time IETF modern privacy-authentication and threshold cryptography stack covering RFC 9497 VOPRF, RFC 9578 Privacy Pass, RFC 9807 OPAQUE-3DH, and RFC 9591 FROST with Cloudflare CIRCL and Zcash FROST CI interop ([Mooncakes](https://mooncakes.io/docs/CoolrfulDARkness/moonvoprf)).
 
 ### Graphics and Media
 
