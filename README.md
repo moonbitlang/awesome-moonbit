@@ -113,6 +113,7 @@ and learning projects. Project names link to their source repositories.
 - [mbtcc](https://github.com/moonbitlang/mbtcc): A C11 compiler implemented in MoonBit.
 - [MoonbitNES](https://github.com/moonbit-community/MoonbitNES): A Nintendo Entertainment System emulator written in MoonBit.
 - [fullstack-moonbit](https://github.com/moonbit-community/fullstack-moonbit): A full-stack todo example using Rabbita and Moonback with SSR and hydration, targeting browser, server, and desktop from one MoonBit project.
+- [getvelvet/velvet](https://github.com/getvelvet/velvet): Self-hosted 4K HDR home cinema using sandboxed MoonBit Wasmtime WIT components for its catalog and provider plugins.
 
 ## Documentation and Learning
 
