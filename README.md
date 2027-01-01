@@ -72,6 +72,7 @@ and learning projects. Project names link to their source repositories.
 - [dowdiness/incr](https://github.com/dowdiness/incr): Incremental recomputation with automatic dependency tracking and durability-based verification.
 - [Luna-Flow/linear-algebra](https://github.com/Luna-Flow/linear-algebra): Checked matrix and vector APIs with mutable and immutable dense representations.
 - [Suquster/moonbit-pathfinding](https://github.com/Suquster/moonbit-pathfinding): Pathfinding and graph algorithms including BFS, Dijkstra, A*, JPS, contraction hierarchies, and hub labels.
+- [zhangjie520/clarabel](https://github.com/zhangjie520/clarabel): Pure-MoonBit, zero-FFI 7-cone convex interior-point solver (LP, QP, SOCP, Exponential, Power, GenPower, and SDP) compiling to `wasm-gc`, `wasm`, `js`, and `native`, with an offline browser studio.
 
 ### Systems and Interoperability
 
