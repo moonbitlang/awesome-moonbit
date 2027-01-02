@@ -104,6 +104,8 @@ and learning projects. Project names link to their source repositories.
 - [setup-moonbit](https://github.com/hustcer/setup-moonbit): A GitHub Action for installing and caching the MoonBit toolchain.
 - [moonbit.nvim](https://github.com/moonbit-community/moonbit.nvim): MoonBit language support for Neovim.
 - [moonbit-corpus](https://github.com/wehhew/moonbit-corpus): Compiler- and Wasm-sandbox-verified MoonBit 1.0 LLM training corpus (CPT/SFT/RLVR), 736-task evaluation harness, and local Ollama models.
+- [cuellyu/oasguard](https://github.com/cuellyu/oasguard): Zero-dependency OpenAPI 3.0/3.1 breaking-change diff engine, 23-rule governance linter, and SARIF 2.1.0 / Markdown / HTML reporter with CLI and browser playground.
+
 
 ## Showcase and Learning Projects
 
